@@ -1,8 +1,40 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>CitrusMidnight</title>
+        <item>
+            <title>3.0.0</title>
+            <pubDate>Thu, 10 Dec 2026 21:44:54 -0700</pubDate>
+            <link>https://citrusmidnight.app</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>219123013</sparkle:version>
+            <sparkle:shortVersionString>3.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.7</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>CitrusMidnight 3.0.0 Beta</h2>
+<h3>Improved</h3>
+<ul>
+<li>The app now uses the official CitrusMidnight icon, with the new glass look on macOS 26 and later.</li>
+<li>Select Items rows are tidier: status labels line up, and a small cloud marks iCloud items.</li>
+<li>Before a restore starts, Review names each app it will install automatically</li>
+<li>Personal licenses show when updates end, and Technician licenses cover unlimited Macs</li>
+<li>Beta builds now unlock Pro with the invite key we send you</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Restoring VS Code settings no longer brings over terminal or git setups that could run commands</li>
+<li>Restoring Sublime Text no longer brings back plugins or package code that could run on launch</li>
+<li>VS Code restore no longer brings back extension storage, tasks, MCP servers or tool paths</li>
+</ul>
+<p>Plus 13 smaller changes.</p>
+]]></description>
+            <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight-3.0.0-219123013-beta.zip" length="33944189" type="application/octet-stream" sparkle:edSignature="ATYzs5eRlybxncBqXQ4RaKXa/Ig+Qhim+Azf2UShrTOQCtYrJKIt0yw7of0wMz7EI0l3sbw2eqiSM3OvuUqgBA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight219123013-218867351.delta" sparkle:deltaFrom="218867351" length="8724082" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CfvFOj3k7vkbWJKzSeN40UXHhHxB+4lZsePsXlTTd5TXlwuZQNtJavEDhfECPK8/EjR2iqFL0mvMHOjKogixCw=="/>
+            </sparkle:deltas>
+        </item>
         <item>
             <title>3.0.0</title>
             <pubDate>Wed, 09 Dec 2026 18:17:40 -0700</pubDate>
@@ -17,10 +49,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <li>First 3.0.0 beta delivered through in-app updates (build 218867351).</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight-3.0.0-218867351-beta.zip" length="31970301" type="application/octet-stream" sparkle:edSignature="XeV5EXpjXpKx0/kD6n0+cW3odT16t9wpRkEocW1w4BpnZG/mgGf67aHl2baQAQt3Zyvw2mv5d7QWPbwQnmFdCw=="></enclosure>
+            <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight-3.0.0-218867351-beta.zip" length="31970301" type="application/octet-stream" sparkle:edSignature="XeV5EXpjXpKx0/kD6n0+cW3odT16t9wpRkEocW1w4BpnZG/mgGf67aHl2baQAQt3Zyvw2mv5d7QWPbwQnmFdCw=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: kAouOJQmXt9YKskZoP4vmVBunqJmGema7AWmCJ+E5WhptpKkV3eaem/DQnaowrA9mp63H1L7Ad9Hx6AZh4JNDA==
-length: 1402
+</rss>
+<!-- sparkle-signatures:
+edSignature: Twr9YtG2Kp9+KtxsDPYVLFpnopG69Sa8NVB3BNDW8lVyLdpqYRCeaXRcuz+x1mroKRJbo4tx8IGGCSorTOsdBA==
+length: 3605
 -->
