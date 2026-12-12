@@ -7,6 +7,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>CitrusMidnight</title>
         <item>
             <title>3.0.0</title>
+            <pubDate>Fri, 11 Dec 2026 20:31:30 -0700</pubDate>
+            <link>https://citrusmidnight.app</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>219186496</sparkle:version>
+            <sparkle:shortVersionString>3.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.7</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>CitrusMidnight 3.0.0 Beta</h2>
+<h3>Improved</h3>
+<ul>
+<li>Free now backs up your whole Documents folder at any size. The 100 MB limit is gone.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Restore logs keep app install lists, account merge errors and the staging path private</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight-3.0.0-219186496-beta.zip" length="34904406" type="application/octet-stream" sparkle:edSignature="WzXK5k4+PlPmW9A8pDacVJFxTuy5/y6N6TVDqpSqmSxQnxcpkPqrlTR25T5T3XwZrx42202Xq1quz0hmavhQDA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight219186496-219127936.delta" sparkle:deltaFrom="219127936" length="4750022" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+sw6ZrrTiEFymfux4Fgesj3pKpbLl1GxUkTjzaApNI8zhwNxdHxz8tlqzAPHW4BIBwslUctgUPhDAEMTLUUsBQ=="/>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight219186496-219123013.delta" sparkle:deltaFrom="219123013" length="5801158" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="olb60sOLC2E6eJqGrPBKpoSPytErflnh1RNweL3Xh4lyDqCpqiH0zV0/kXvnxXuIaHHf2BbCecQH13dpGtKLCg=="/>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight219186496-218867351.delta" sparkle:deltaFrom="218867351" length="10245738" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mXQg1zQtHC7rec/twKEZfidhu8ZTLRzN99iEtCxBf61z4QQZ+pasjhW8V0FZSPU/BBECuq2uMUCTfXiwV3StCQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>3.0.0</title>
             <pubDate>Thu, 10 Dec 2026 22:00:53 -0700</pubDate>
             <link>https://citrusmidnight.app</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -83,6 +108,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: jP+yeqWTMe49CKcRLR0GbeqfkDkhMT0v67Smi8NpdciNCqk5hjoXhIHn3cstXlVsXuWMlylVQOofUMmshSxGAQ==
-length: 5921
+edSignature: GKNkJjaEXrqFNBrjR9ndM9nJYdp8zH2XhQTYnUdhc9U/ahkG3m7zoiFCtxAOJFlRU5OdRqbVg9germPsvp5qDQ==
+length: 8438
 -->
