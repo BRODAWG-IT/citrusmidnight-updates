@@ -7,6 +7,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>CitrusMidnight</title>
         <item>
             <title>3.0.0</title>
+            <pubDate>Sat, 12 Dec 2026 18:46:24 -0700</pubDate>
+            <link>https://citrusmidnight.app</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>219284268</sparkle:version>
+            <sparkle:shortVersionString>3.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.7</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>CitrusMidnight 3.0.0 Beta</h2>
+<h3>Improved</h3>
+<ul>
+<li>Diagnostics is simpler: just Report a problem and Open logs folder, with no codes to copy.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Send &amp; Receive no longer floods the system log while looking for nearby Macs</li>
+<li>Encrypt archives in Settings now applies to a backup wizard that is already open</li>
+<li>No more false &quot;Dock percent is hidden&quot; warning when Badge isn&#x27;t actually switched off</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight-3.0.0-219284268-beta.zip" length="35103831" type="application/octet-stream" sparkle:edSignature="o1rRDm1TaroiUhq1lZ4j5g2DBkjwKu3rcMTxlMRzh8Rtn3XWKWo0sEtItrisThvfQebshHbi0pids6ChC0UIBg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight219284268-219216244.delta" sparkle:deltaFrom="219216244" length="4457874" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Jur/7KTG0L/y7Qh8/1OX6TMcVf8LYazKnHocS1A/MJlAYSt8yikq2nVVroeXQD3aV3KKMkscMw8xNWoljbEKCg=="/>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight219284268-219186496.delta" sparkle:deltaFrom="219186496" length="4730482" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XgpkEbKiAmsFve9f9O4wjaus3jxiqokad+i3DUj3XQfEZEDB71gEG7Zxqh8CP8I/pylAzLX/PgNzibnD1x0rCg=="/>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight219284268-219127936.delta" sparkle:deltaFrom="219127936" length="5626222" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Hj8I5WkriHOqOumAp098PWTlmEvgBJK9fyQajKl6QUjCgTpRZ105Q32Ckgg/qK4Q/+Ujp3NFeI6UL0oYLPiNCw=="/>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight219284268-219123013.delta" sparkle:deltaFrom="219123013" length="6609554" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xHKyOxgWt3bVJzrz7YylPsjWDTY2RmG9aT5kDwoVrTkMuihhT9NANaOpDxfNCdsBFFbqKlOnRpq1bTR/2O0pCA=="/>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight219284268-218867351.delta" sparkle:deltaFrom="218867351" length="10633322" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4Fq7p7EGGbv/9LFPeQalY8TQGqj7LrUAdiXMyT4GPvgU5qgxsWlNo2yp8Tl/iOK33nquNofiKQ7n0QYh+LGUDw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>3.0.0</title>
             <pubDate>Fri, 11 Dec 2026 22:30:07 -0700</pubDate>
             <link>https://citrusmidnight.app</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -139,6 +168,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 7ckby5MjkYCy8cPzhJd/dypzdhNBI/JUTQGqwAEeWFc6YNPoqLfK3u8KtXN+MOO0Sy/A7L+6YqjKOxGPTIxFAg==
-length: 11654
+edSignature: 5UnAyVPGRNqpEtzc8Aql2bMdbHT5Q2kDf4aolNOAZ3C+bFJi/2tYPzwGx3jVVDXK2jnaw8c6DjgnOLGB/fkkBg==
+length: 15281
 -->
