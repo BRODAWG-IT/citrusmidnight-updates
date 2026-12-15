@@ -7,6 +7,34 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>CitrusMidnight</title>
         <item>
             <title>3.0.0</title>
+            <pubDate>Mon, 14 Dec 2026 17:35:30 -0700</pubDate>
+            <link>https://citrusmidnight.app</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>1000</sparkle:version>
+            <sparkle:shortVersionString>3.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.7</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>CitrusMidnight 3.0.0 Beta</h2>
+<h3>New</h3>
+<ul>
+<li>Encrypting and decrypting a backup now show their own 0-100% progress</li>
+</ul>
+<h3>Improved</h3>
+<ul>
+<li>Versions now read like 3.0.0.1000. Beta 1–7 users: install the latest beta by hand once.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Fixed a &quot;damaged app&quot; warning when the download is unzipped by a third-party app.</li>
+<li>Large encrypted backups no longer use up all memory and freeze your Mac</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight-3.0.0-1000-beta.zip" length="35247349" type="application/octet-stream" sparkle:edSignature="O5+GpGMIeemnepi0ht78/8yV8r7v3zBH2ZZDwJXnWnTOBDxhS/ZBam7kevL80756o5vuGBWVbAYm30GvAjnHBg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight1000-8.delta" sparkle:deltaFrom="8" length="3117402" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6c/gIaHdJNYsLpmbGrOEs2MSdQNKb5DE0TO9De/POm9nymc6fKBJHLc4UA9ETtXUM7RgBpozpkn9zxo4+zYWCA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>3.0.0</title>
             <pubDate>Mon, 14 Dec 2026 09:41:06 -0700</pubDate>
             <link>https://citrusmidnight.app</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -25,6 +53,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Oob+PVGj6koDfv92vB84d65vAR0diMyMW97vSoh+hi6/vT5ZKZ1E7rwyPHb2+KCzJ26rq9bRDiJELPdTj3NWBQ==
-length: 1476
+edSignature: A5pJAUZyMVFIW8HV5grgslr98w0Wp+vWcysQeQD+F0Y8xnu59nvPto0Dae8VUL9lxH9WwyAdO8liLaZItJO5Dg==
+length: 3246
 -->
