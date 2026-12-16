@@ -7,6 +7,37 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>CitrusMidnight</title>
         <item>
             <title>3.0.0</title>
+            <pubDate>Tue, 15 Dec 2026 20:51:08 -0700</pubDate>
+            <link>https://citrusmidnight.app</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>1001</sparkle:version>
+            <sparkle:shortVersionString>3.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.7</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>CitrusMidnight 3.0.0 Beta</h2>
+<h3>New</h3>
+<ul>
+<li>Restore: approval lists each app and its source; the report keeps a tamper-evident install record.</li>
+<li>About: Acknowledgements lists Installomator&#x27;s license; bundled script notes our changes</li>
+<li>Send &amp; Receive shows the transfer percent on the Dock icon</li>
+<li>Slack can bring every workspace you&#x27;re signed into to your new Mac: tick Workspace sign-ins</li>
+</ul>
+<h3>Improved</h3>
+<ul>
+<li>Keychain chooser: rows now match Select Items, with switches and one line per app</li>
+<li>Apple Mail groups into Accounts and Settings; each account says if its mail comes back</li>
+<li>Switches that are off now have a visible edge in Dark and Light mode</li>
+<li>Onboarding now fits MacBook Air, MacBook Pro 14&quot; and MacBook Neo at the Larger Text display size: while it shows, the window can shrink to 960×500, and the layout narrows the brand rail, uses two category columns and tighter gaps. Footer buttons are Mac-size (28pt). The window returns to 1080×700 when onboarding ends.</li>
+</ul>
+<p>Plus 13 smaller changes.</p>
+]]></description>
+            <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight-3.0.0-1001-beta.zip" length="35585540" type="application/octet-stream" sparkle:edSignature="H8WKMDlq980Fm4I9NTuSZZj7vQA8whzt3FLt/ZV2yt2yulxh1WJYy7rH9S1/0+BnNvM1m919D6645UmRH44NDQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight1001-1000.delta" sparkle:deltaFrom="1000" length="5844598" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YItf8ONNfZeUnMTNpJfRw+SJ1Gsq76UctIFe06rTAgRdRc9P7sS2yBce2O47eiRo+l3NaEODzGSpZkcjluISBw=="/>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight1001-8.delta" sparkle:deltaFrom="8" length="5869594" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qmiyzvqRR0olQmXlWXHGDeoysNVPog7utVnk2biDUNnqlL10E9aCM3NfWqytj0QEYRdegcND/pAJOr7v4uD3DA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>3.0.0</title>
             <pubDate>Mon, 14 Dec 2026 17:35:30 -0700</pubDate>
             <link>https://citrusmidnight.app</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -53,6 +84,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: A5pJAUZyMVFIW8HV5grgslr98w0Wp+vWcysQeQD+F0Y8xnu59nvPto0Dae8VUL9lxH9WwyAdO8liLaZItJO5Dg==
-length: 3246
+edSignature: G0PskT6t0flvy31bbI6i+/Cl5BxSci0T4uitD2rzEAvVVpmJoVG8115vnRKkAWGSs9ysDltMSHiWYkkiLu8OAg==
+length: 6090
 -->
