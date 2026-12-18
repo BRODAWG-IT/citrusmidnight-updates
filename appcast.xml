@@ -7,6 +7,39 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>CitrusMidnight</title>
         <item>
             <title>3.0.0</title>
+            <pubDate>Thu, 17 Dec 2026 22:05:18 -0700</pubDate>
+            <link>https://citrusmidnight.app</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>1003</sparkle:version>
+            <sparkle:shortVersionString>3.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>CitrusMidnight 3.0.0 Beta</h2>
+<h3>New</h3>
+<ul>
+<li>You&#x27;re now asked to agree to the Terms of Use before you use CitrusMidnight</li>
+<li>Backup and restore reports now show the size of each folder in User Files.</li>
+<li>Back up Homebrew bottles so restore can skip those downloads (off by default)</li>
+</ul>
+<h3>Improved</h3>
+<ul>
+<li>Apple Mail is simpler: pick an account by name, then saved mail and settings for this Mac</li>
+<li>User Files: click Desktop, Documents or Downloads to open it; partial picks show a dash</li>
+<li>History: Backups and Restores share one search bar, with cleaner buttons and a faster switch</li>
+<li>The Recovery Kit, when turned on, now holds a double-click installer for CitrusMidnight</li>
+<li>The &quot;Reinstall apps?&quot; box now says in plain words which apps are installed for you and which ones you install yourself.</li>
+</ul>
+<p>Plus 29 smaller changes.</p>
+]]></description>
+            <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight-3.0.0-1003-beta.zip" length="36005217" type="application/octet-stream" sparkle:edSignature="7DLwb5WNVLj0uesIuDHp7HEz68uawHIhyUiuBD0HIP+Kp+G3NpdYDtxVtpTAYRDZ+U6B94JClciKEl8z5/DfCw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight1003-1002.delta" sparkle:deltaFrom="1002" length="5862410" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="v7bVjWfzEuT9VbzzKdpNsWBrSL3EEJjDibqUyDRy55fRF9sLC7RIRcXYdrBjZUsmstv8hLMe4UI5/obuxYlSDg=="/>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight1003-1001.delta" sparkle:deltaFrom="1001" length="6181462" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CQwEACpR6rqdxECaClqWGrMsgRt1zZydIL3K4cwj/ZEmfFXSvYY84xNTPZl1z7RF5tLHo+a7Gy0aaus0/JaWCw=="/>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight1003-1000.delta" sparkle:deltaFrom="1000" length="7630798" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8MqmhJPhyS9Ri5yRkdYqd8IkPXm+7dbzaxlJMJX9C0G5D3ynTblInoucfAE7Y0VeYdWxWGyuNxwfUzbH6AN4Aw=="/>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight1003-8.delta" sparkle:deltaFrom="8" length="7666374" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HOqQEAMRqAh7XXLmUq+I7FhR4b3lgJQQOURlREz2Muq3r7oxrAgX6EkmnCerD6fpcxoErQwKMuUUB/ApuiVKDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>3.0.0</title>
             <pubDate>Wed, 16 Dec 2026 16:11:15 -0700</pubDate>
             <link>https://citrusmidnight.app</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -111,6 +144,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Z6WdZfxM0tV35uYix6442l3cezyzQ8rSefdmQxf5lzxcJPYopwfnrzBuT5UWqYFPeEp60YeKhS/Cmpa+KgCnAA==
-length: 8703
+edSignature: fpvl1H73gBRslC5ZlFWHUrStIaXr1rs7A9xij3Mf40ra1jGrb/qzCev7VExfrYaGIOtpQwkM4GXBvW9KmQaiDw==
+length: 12233
 -->
