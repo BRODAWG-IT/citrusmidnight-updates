@@ -7,6 +7,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>CitrusMidnight</title>
         <item>
             <title>3.0.0</title>
+            <pubDate>Mon, 21 Dec 2026 17:44:34 -0700</pubDate>
+            <link>https://citrusmidnight.app</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>1005</sparkle:version>
+            <sparkle:shortVersionString>3.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>CitrusMidnight 3.0.0 Beta</h2>
+<h3>Improved</h3>
+<ul>
+<li>Keychain chooser: native checkboxes, Select all, and plain-word rows instead of technical names.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Canva now shows its own icon in App Preferences, even when Canva is not installed.</li>
+<li>Resizing the window mid-backup or restore no longer sends you back to step 1.</li>
+<li>Keychain chooser test no longer fails on a Mac that has Raycast 2 installed.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight-3.0.0-1005-beta.zip" length="36274005" type="application/octet-stream" sparkle:edSignature="QlnaDlwZDceGKNXdwOkDCtN5UTV1fYKS/deUmd9dk8TylW2QCAVQewZ5HhPPKTBbrs8fHlXrO5+dn+dsabqjCQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight1005-1004.delta" sparkle:deltaFrom="1004" length="3641426" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xLbjQ2TCo70qmPeKfeCLfuyceZP1VdUecAZFjMmWV5d301Rwr0PMFfOH2XnIZO1BYrqri4klx38xC9TpOy7EDA=="/>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight1005-1003.delta" sparkle:deltaFrom="1003" length="6266830" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vGVLqGzkau34tB9QCH5uB1dVbh0Rpn5rNc5FhFd55bh7RlLmfXigd0gXvurPDW01h0Q0R1SLSqVgvcUruGauAg=="/>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight1005-1002.delta" sparkle:deltaFrom="1002" length="7742926" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BEZi9jbwNuUTWzO7qS8O9thWvJFYywNbFNqFZq2M4qi3lXnZnIqVf6H8iAvZSl5Vq6UwUA9QECBDXsbn37nbDw=="/>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight1005-1001.delta" sparkle:deltaFrom="1001" length="7990070" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="sfSn+VLCPikdWpfs6EQN0HNmFQTqs23uSMeYYL0xS/hgKhY8UnrfN/nUgnlYJP+ZkWZ/Wh/oIFhgh6/FOZ4oDw=="/>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight1005-1000.delta" sparkle:deltaFrom="1000" length="9100378" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="h8MT7Nm+OxBvfHJLC9HvnQwtLnD8doMfxJ6AzL9Fd2R2Zfy4N2VZW7Gb5hX6Owz9POfT+42prUJP5J39fQ/iDQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>3.0.0</title>
             <pubDate>Sun, 20 Dec 2026 21:22:49 -0700</pubDate>
             <link>https://citrusmidnight.app</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -167,6 +196,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: jbmQQDORQ7xLyRhvAlnFD9GZcfz1UUx7QOb+u+QiqXHsQIaz51Grl5D9FgJR71Y1VIxplk5KI1WxjrTXAdAtBQ==
-length: 15451
+edSignature: wtCYcoP84EgL1/oAKznHUmQgM4YUvbFnrhkF+gttP4GRhZDhyc99WWuqs8kbeFBELAKFt+Dg6osbB7ZjKDsGAg==
+length: 18973
 -->
