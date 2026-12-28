@@ -7,6 +7,40 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>CitrusMidnight</title>
         <item>
             <title>3.0.0</title>
+            <pubDate>Mon, 28 Dec 2026 16:37:27 -0700</pubDate>
+            <link>https://citrusmidnight.app</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>1008</sparkle:version>
+            <sparkle:shortVersionString>3.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>CitrusMidnight 3.0.0 Beta</h2>
+<h3>Improved</h3>
+<ul>
+<li>Account menus now show the provider, like &quot;iCloud - john.doe@gmail.com&quot;</li>
+<li>Backup review names what&#x27;s inside each category, shows real sizes, and lists what you left out</li>
+<li>Browser items use plainer words, like &quot;2 saved passwords&quot; and &quot;Site Data&quot;</li>
+<li>Restore review names what&#x27;s coming back in each category, and lists what stays behind</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Docker images and volumes added after your first scan now start selected for backup</li>
+<li>Unticking a file or folder you had ticked again in User Files now leaves it out of the backup</li>
+<li>Cookies and website data stay out of browser backups unless you turn them on</li>
+<li>Choosing a drive now warns you when lots of small files won&#x27;t fit, and a full drive stops the backup</li>
+</ul>
+<p>Plus 8 smaller changes.</p>
+]]></description>
+            <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight-3.0.0-1008-beta.zip" length="37487970" type="application/octet-stream" sparkle:edSignature="MAYpMDrkv/xSZyumyqc9j7+i/q+eWz7UWmMJP9KjpgiXhS7wV6OEwWNx4J4m9w2fLpN+IHzjp0qXqr1OSxWNCw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight1008-1007.delta" sparkle:deltaFrom="1007" length="6928810" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ql5/A12PJf+RxrA85+gQ2OtNrIZx71r50CDRsALmGinaSvIZPNbu9c/Zd7v14JqiYVtjqy3hjOQqPxsMxUH2DA=="/>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight1008-1006.delta" sparkle:deltaFrom="1006" length="9942634" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="lH/sS5HbIgOwnK+VoaGno8MhFFBTsNSq9/wgmc/8jY2KcvrTuNDin38RJXylkneC4qROy7s8YaVTMCc4NGHiAg=="/>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight1008-1005.delta" sparkle:deltaFrom="1005" length="11720166" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8GwTBMyL/61llT9A0n0ps7rIDYV9+JTZExVnMhSRCXDJnuWrUnqQD1WTBvwwF9Nnw3+EvJKxMhkCvQQOCvmiCA=="/>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight1008-1004.delta" sparkle:deltaFrom="1004" length="11763690" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xskbnbDiPTAj1QqcmgQTVI+OF4O37zluMmoGVwHCdAMXdg4JszMyuHfvG3sd/s8mmCe6TRyQimQfbs14MzQSDw=="/>
+                <enclosure url="https://github.com/BRODAWG-IT/citrusmidnight-updates/releases/download/sparkle-updates/CitrusMidnight1008-1003.delta" sparkle:deltaFrom="1003" length="12743582" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wOPzJJ8ZCMrD+9pEcZcdvYiiW4br4JCmIf6SdLNgq89yGW6tmalmfYydclT1dqx7lEvyCT826h8se91GBQ3JCA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>3.0.0</title>
             <pubDate>Fri, 25 Dec 2026 15:52:14 -0700</pubDate>
             <link>https://citrusmidnight.app</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -259,6 +293,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: VnGjiX3dPTvAusg23MwL9OfImZ6D73VN30M9CNONqZ3AA9XUwnDLJr7uvqcDZzOl3BeZOPhoQiqbFIqd4BqbAg==
-length: 26738
+edSignature: T9IlHKatvqwfYOV0bewY27v3+tLBd5RdbAWj9kKA/mUAkjvqbFVwi5DEWdOpPChlmNy6e+FuE28d0YUKji8mBg==
+length: 30723
 -->
